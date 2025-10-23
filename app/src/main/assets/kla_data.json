@@ -1,0 +1,1361 @@
+[
+    {
+        "no": 1,
+        "kelurahan": "Kebon Jeruk",
+        "kecamatan": "Andir",
+        "nilai_klaster_1": 65.49,
+        "nilai_klaster_2": 62.52,
+        "nilai_klaster_3": 62.41,
+        "total_nilai": 190.42
+    },
+    {
+        "no": 2,
+        "kelurahan": "Ciroyom",
+        "kecamatan": "Andir",
+        "nilai_klaster_1": 87.87,
+        "nilai_klaster_2": 60.83,
+        "nilai_klaster_3": 62.63,
+        "total_nilai": 211.33
+    },
+    {
+        "no": 3,
+        "kelurahan": "Dungus Cariang",
+        "kecamatan": "Andir",
+        "nilai_klaster_1": 61.68,
+        "nilai_klaster_2": 86.8,
+        "nilai_klaster_3": 94.8,
+        "total_nilai": 243.28
+    },
+    {
+        "no": 4,
+        "kelurahan": "Campaka",
+        "kecamatan": "Andir",
+        "nilai_klaster_1": 94.28,
+        "nilai_klaster_2": 61.8,
+        "nilai_klaster_3": 65.86,
+        "total_nilai": 221.94
+    },
+    {
+        "no": 5,
+        "kelurahan": "Garuda",
+        "kecamatan": "Andir",
+        "nilai_klaster_1": 74.69,
+        "nilai_klaster_2": 81.55,
+        "nilai_klaster_3": 75.6,
+        "total_nilai": 231.84
+    },
+    {
+        "no": 6,
+        "kelurahan": "Maleber",
+        "kecamatan": "Andir",
+        "nilai_klaster_1": 71.35,
+        "nilai_klaster_2": 87.24,
+        "nilai_klaster_3": 80.6,
+        "total_nilai": 239.19
+    },
+    {
+        "no": 7,
+        "kelurahan": "Antapani Kidul",
+        "kecamatan": "Antapani",
+        "nilai_klaster_1": 70.51,
+        "nilai_klaster_2": 70.46,
+        "nilai_klaster_3": 68.3,
+        "total_nilai": 209.27
+    },
+    {
+        "no": 8,
+        "kelurahan": "Antapani Kulon",
+        "kecamatan": "Antapani",
+        "nilai_klaster_1": 61.42,
+        "nilai_klaster_2": 68.71,
+        "nilai_klaster_3": 74.47,
+        "total_nilai": 204.6
+    },
+    {
+        "no": 9,
+        "kelurahan": "Antapani Tengah",
+        "kecamatan": "Antapani",
+        "nilai_klaster_1": 78.56,
+        "nilai_klaster_2": 79.08,
+        "nilai_klaster_3": 71.02,
+        "total_nilai": 228.66
+    },
+    {
+        "no": 10,
+        "kelurahan": "Antapani Wetan",
+        "kecamatan": "Antapani",
+        "nilai_klaster_1": 90.81,
+        "nilai_klaster_2": 77.28,
+        "nilai_klaster_3": 93.18,
+        "total_nilai": 261.27
+    },
+    {
+        "no": 11,
+        "kelurahan": "Cisaranten Endah",
+        "kecamatan": "Arcamanik",
+        "nilai_klaster_1": 91.35,
+        "nilai_klaster_2": 83.33,
+        "nilai_klaster_3": 79.55,
+        "total_nilai": 254.23
+    },
+    {
+        "no": 12,
+        "kelurahan": "Cisaranten Kulon",
+        "kecamatan": "Arcamanik",
+        "nilai_klaster_1": 63.21,
+        "nilai_klaster_2": 73.43,
+        "nilai_klaster_3": 88.54,
+        "total_nilai": 225.18
+    },
+    {
+        "no": 13,
+        "kelurahan": "Sukamiskin",
+        "kecamatan": "Arcamanik",
+        "nilai_klaster_1": 83.51,
+        "nilai_klaster_2": 78.37,
+        "nilai_klaster_3": 87.94,
+        "total_nilai": 249.82
+    },
+    {
+        "no": 14,
+        "kelurahan": "Cisaranten Bina Harapan",
+        "kecamatan": "Arcamanik",
+        "nilai_klaster_1": 71.77,
+        "nilai_klaster_2": 87.79,
+        "nilai_klaster_3": 78.63,
+        "total_nilai": 238.19
+    },
+    {
+        "no": 15,
+        "kelurahan": "Cibadak",
+        "kecamatan": "Astanaanyar",
+        "nilai_klaster_1": 89.88,
+        "nilai_klaster_2": 74.01,
+        "nilai_klaster_3": 82.72,
+        "total_nilai": 246.61
+    },
+    {
+        "no": 16,
+        "kelurahan": "Karang Anyar",
+        "kecamatan": "Astanaanyar",
+        "nilai_klaster_1": 83.84,
+        "nilai_klaster_2": 61.49,
+        "nilai_klaster_3": 72.27,
+        "total_nilai": 217.6
+    },
+    {
+        "no": 17,
+        "kelurahan": "Nyengseret",
+        "kecamatan": "Astanaanyar",
+        "nilai_klaster_1": 88.69,
+        "nilai_klaster_2": 93.22,
+        "nilai_klaster_3": 77.3,
+        "total_nilai": 259.21
+    },
+    {
+        "no": 18,
+        "kelurahan": "Panjunan",
+        "kecamatan": "Astanaanyar",
+        "nilai_klaster_1": 76.78,
+        "nilai_klaster_2": 71.27,
+        "nilai_klaster_3": 85.92,
+        "total_nilai": 233.97
+    },
+    {
+        "no": 19,
+        "kelurahan": "Karasak",
+        "kecamatan": "Astanaanyar",
+        "nilai_klaster_1": 80.98,
+        "nilai_klaster_2": 84.65,
+        "nilai_klaster_3": 81.01,
+        "total_nilai": 246.64
+    },
+    {
+        "no": 20,
+        "kelurahan": "Pelindung Hewan",
+        "kecamatan": "Astanaanyar",
+        "nilai_klaster_1": 89.64,
+        "nilai_klaster_2": 73.73,
+        "nilai_klaster_3": 73.75,
+        "total_nilai": 237.12
+    },
+    {
+        "no": 21,
+        "kelurahan": "Sukahaji",
+        "kecamatan": "Babakan Ciparay",
+        "nilai_klaster_1": 68.22,
+        "nilai_klaster_2": 68.57,
+        "nilai_klaster_3": 60.83,
+        "total_nilai": 197.62
+    },
+    {
+        "no": 22,
+        "kelurahan": "Babakan",
+        "kecamatan": "Babakan Ciparay",
+        "nilai_klaster_1": 83.3,
+        "nilai_klaster_2": 92.61,
+        "nilai_klaster_3": 87.56,
+        "total_nilai": 263.47
+    },
+    {
+        "no": 23,
+        "kelurahan": "Babakan Asih",
+        "kecamatan": "Bojongloa Kaler",
+        "nilai_klaster_1": 64.37,
+        "nilai_klaster_2": 93.23,
+        "nilai_klaster_3": 65.72,
+        "total_nilai": 223.32
+    },
+    {
+        "no": 24,
+        "kelurahan": "Margahayu Utara",
+        "kecamatan": "Babakan Ciparay",
+        "nilai_klaster_1": 85.05,
+        "nilai_klaster_2": 93.3,
+        "nilai_klaster_3": 80.36,
+        "total_nilai": 258.71
+    },
+    {
+        "no": 25,
+        "kelurahan": "Margasuka",
+        "kecamatan": "Babakan Ciparay",
+        "nilai_klaster_1": 87.01,
+        "nilai_klaster_2": 89.81,
+        "nilai_klaster_3": 87.99,
+        "total_nilai": 264.81
+    },
+    {
+        "no": 26,
+        "kelurahan": "Cirangrang",
+        "kecamatan": "Babakan Ciparay",
+        "nilai_klaster_1": 88.0,
+        "nilai_klaster_2": 79.93,
+        "nilai_klaster_3": 92.87,
+        "total_nilai": 260.8
+    },
+    {
+        "no": 27,
+        "kelurahan": "Wates",
+        "kecamatan": "Bandung Kidul",
+        "nilai_klaster_1": 69.57,
+        "nilai_klaster_2": 73.95,
+        "nilai_klaster_3": 62.29,
+        "total_nilai": 205.81
+    },
+    {
+        "no": 28,
+        "kelurahan": "Batununggal",
+        "kecamatan": "Bandung Kidul",
+        "nilai_klaster_1": 71.34,
+        "nilai_klaster_2": 67.9,
+        "nilai_klaster_3": 70.1,
+        "total_nilai": 209.34
+    },
+    {
+        "no": 29,
+        "kelurahan": "Mengger",
+        "kecamatan": "Bandung Kidul",
+        "nilai_klaster_1": 86.72,
+        "nilai_klaster_2": 88.12,
+        "nilai_klaster_3": 81.47,
+        "total_nilai": 256.31
+    },
+    {
+        "no": 30,
+        "kelurahan": "Kujangsari",
+        "kecamatan": "Bandung Kidul",
+        "nilai_klaster_1": 65.67,
+        "nilai_klaster_2": 69.04,
+        "nilai_klaster_3": 84.94,
+        "total_nilai": 219.65
+    },
+    {
+        "no": 31,
+        "kelurahan": "Warung Muncang",
+        "kecamatan": "Bandung Kulon",
+        "nilai_klaster_1": 81.2,
+        "nilai_klaster_2": 68.66,
+        "nilai_klaster_3": 94.03,
+        "total_nilai": 243.89
+    },
+    {
+        "no": 32,
+        "kelurahan": "Caringin",
+        "kecamatan": "Bandung Kulon",
+        "nilai_klaster_1": 72.54,
+        "nilai_klaster_2": 84.1,
+        "nilai_klaster_3": 73.26,
+        "total_nilai": 229.9
+    },
+    {
+        "no": 33,
+        "kelurahan": "Cibuntu",
+        "kecamatan": "Bandung Kulon",
+        "nilai_klaster_1": 71.46,
+        "nilai_klaster_2": 85.69,
+        "nilai_klaster_3": 68.99,
+        "total_nilai": 226.14
+    },
+    {
+        "no": 34,
+        "kelurahan": "Cijerah",
+        "kecamatan": "Bandung Kulon",
+        "nilai_klaster_1": 90.52,
+        "nilai_klaster_2": 62.01,
+        "nilai_klaster_3": 84.07,
+        "total_nilai": 236.6
+    },
+    {
+        "no": 35,
+        "kelurahan": "Cigondewah Kaler",
+        "kecamatan": "Bandung Kulon",
+        "nilai_klaster_1": 93.0,
+        "nilai_klaster_2": 81.59,
+        "nilai_klaster_3": 82.35,
+        "total_nilai": 256.94
+    },
+    {
+        "no": 36,
+        "kelurahan": "Cigondewah Kidul",
+        "kecamatan": "Bandung Kulon",
+        "nilai_klaster_1": 67.22,
+        "nilai_klaster_2": 73.61,
+        "nilai_klaster_3": 75.26,
+        "total_nilai": 216.09
+    },
+    {
+        "no": 37,
+        "kelurahan": "Cigondewah Rahayu",
+        "kecamatan": "Bandung Kulon",
+        "nilai_klaster_1": 72.59,
+        "nilai_klaster_2": 68.85,
+        "nilai_klaster_3": 80.44,
+        "total_nilai": 221.88
+    },
+    {
+        "no": 38,
+        "kelurahan": "Gempol Sari",
+        "kecamatan": "Bandung Kulon",
+        "nilai_klaster_1": 81.49,
+        "nilai_klaster_2": 90.52,
+        "nilai_klaster_3": 72.02,
+        "total_nilai": 244.03
+    },
+    {
+        "no": 39,
+        "kelurahan": "Cihapit",
+        "kecamatan": "Bandung Wetan",
+        "nilai_klaster_1": 92.12,
+        "nilai_klaster_2": 80.67,
+        "nilai_klaster_3": 79.05,
+        "total_nilai": 251.84
+    },
+    {
+        "no": 40,
+        "kelurahan": "Citarum",
+        "kecamatan": "Bandung Wetan",
+        "nilai_klaster_1": 81.97,
+        "nilai_klaster_2": 74.87,
+        "nilai_klaster_3": 78.97,
+        "total_nilai": 235.81
+    },
+    {
+        "no": 41,
+        "kelurahan": "Taman Sari",
+        "kecamatan": "Bandung Wetan",
+        "nilai_klaster_1": 62.66,
+        "nilai_klaster_2": 60.04,
+        "nilai_klaster_3": 76.61,
+        "total_nilai": 199.31
+    },
+    {
+        "no": 42,
+        "kelurahan": "Kacapiring",
+        "kecamatan": "Batununggal",
+        "nilai_klaster_1": 60.42,
+        "nilai_klaster_2": 84.63,
+        "nilai_klaster_3": 62.58,
+        "total_nilai": 207.63
+    },
+    {
+        "no": 43,
+        "kelurahan": "Kebon Waru",
+        "kecamatan": "Batununggal",
+        "nilai_klaster_1": 86.84,
+        "nilai_klaster_2": 71.91,
+        "nilai_klaster_3": 93.62,
+        "total_nilai": 252.37
+    },
+    {
+        "no": 44,
+        "kelurahan": "Cibangkong",
+        "kecamatan": "Batununggal",
+        "nilai_klaster_1": 70.03,
+        "nilai_klaster_2": 62.89,
+        "nilai_klaster_3": 83.78,
+        "total_nilai": 216.7
+    },
+    {
+        "no": 45,
+        "kelurahan": "Samoja",
+        "kecamatan": "Batununggal",
+        "nilai_klaster_1": 71.01,
+        "nilai_klaster_2": 63.85,
+        "nilai_klaster_3": 62.09,
+        "total_nilai": 196.95
+    },
+    {
+        "no": 46,
+        "kelurahan": "Kebon Gedang",
+        "kecamatan": "Batununggal",
+        "nilai_klaster_1": 64.67,
+        "nilai_klaster_2": 76.51,
+        "nilai_klaster_3": 80.39,
+        "total_nilai": 221.57
+    },
+    {
+        "no": 47,
+        "kelurahan": "Maleer",
+        "kecamatan": "Batununggal",
+        "nilai_klaster_1": 84.33,
+        "nilai_klaster_2": 77.39,
+        "nilai_klaster_3": 74.11,
+        "total_nilai": 235.83
+    },
+    {
+        "no": 48,
+        "kelurahan": "Binong",
+        "kecamatan": "Batununggal",
+        "nilai_klaster_1": 77.22,
+        "nilai_klaster_2": 74.74,
+        "nilai_klaster_3": 74.79,
+        "total_nilai": 226.75
+    },
+    {
+        "no": 49,
+        "kelurahan": "Gumuruh",
+        "kecamatan": "Batununggal",
+        "nilai_klaster_1": 87.3,
+        "nilai_klaster_2": 93.61,
+        "nilai_klaster_3": 73.71,
+        "total_nilai": 254.62
+    },
+    {
+        "no": 50,
+        "kelurahan": "Jamika",
+        "kecamatan": "Bojongloa Kaler",
+        "nilai_klaster_1": 94.61,
+        "nilai_klaster_2": 60.41,
+        "nilai_klaster_3": 76.94,
+        "total_nilai": 231.96
+    },
+    {
+        "no": 51,
+        "kelurahan": "Suka Asih",
+        "kecamatan": "Bojongloa Kaler",
+        "nilai_klaster_1": 92.57,
+        "nilai_klaster_2": 69.03,
+        "nilai_klaster_3": 94.85,
+        "total_nilai": 256.45
+    },
+    {
+        "no": 52,
+        "kelurahan": "Babakan Asih",
+        "kecamatan": "Bojongloa Kaler",
+        "nilai_klaster_1": 75.1,
+        "nilai_klaster_2": 71.33,
+        "nilai_klaster_3": 93.38,
+        "total_nilai": 239.81
+    },
+    {
+        "no": 53,
+        "kelurahan": "Babakan Tarogong",
+        "kecamatan": "Bojongloa Kaler",
+        "nilai_klaster_1": 72.79,
+        "nilai_klaster_2": 61.25,
+        "nilai_klaster_3": 81.57,
+        "total_nilai": 215.61
+    },
+    {
+        "no": 54,
+        "kelurahan": "Kopo",
+        "kecamatan": "Bojongloa Kaler",
+        "nilai_klaster_1": 92.95,
+        "nilai_klaster_2": 79.68,
+        "nilai_klaster_3": 90.77,
+        "total_nilai": 263.4
+    },
+    {
+        "no": 55,
+        "kelurahan": "Situsaeur",
+        "kecamatan": "Bojongloa Kidul",
+        "nilai_klaster_1": 91.89,
+        "nilai_klaster_2": 81.26,
+        "nilai_klaster_3": 61.4,
+        "total_nilai": 234.55
+    },
+    {
+        "no": 56,
+        "kelurahan": "Kebon Lega",
+        "kecamatan": "Bojongloa Kidul",
+        "nilai_klaster_1": 83.85,
+        "nilai_klaster_2": 84.24,
+        "nilai_klaster_3": 84.93,
+        "total_nilai": 253.02
+    },
+    {
+        "no": 57,
+        "kelurahan": "Cibaduyut",
+        "kecamatan": "Bojongloa Kidul",
+        "nilai_klaster_1": 65.94,
+        "nilai_klaster_2": 91.97,
+        "nilai_klaster_3": 72.89,
+        "total_nilai": 230.8
+    },
+    {
+        "no": 58,
+        "kelurahan": "Mekar Wangi",
+        "kecamatan": "Bojongloa Kidul",
+        "nilai_klaster_1": 78.91,
+        "nilai_klaster_2": 61.73,
+        "nilai_klaster_3": 71.85,
+        "total_nilai": 212.49
+    },
+    {
+        "no": 59,
+        "kelurahan": "Cibaduyut Wetan",
+        "kecamatan": "Bojongloa Kidul",
+        "nilai_klaster_1": 84.79,
+        "nilai_klaster_2": 66.83,
+        "nilai_klaster_3": 81.06,
+        "total_nilai": 232.68
+    },
+    {
+        "no": 60,
+        "kelurahan": "Cibaduyut Kidul",
+        "kecamatan": "Bojongloa Kidul",
+        "nilai_klaster_1": 76.46,
+        "nilai_klaster_2": 86.9,
+        "nilai_klaster_3": 75.03,
+        "total_nilai": 238.39
+    },
+    {
+        "no": 61,
+        "kelurahan": "Jati Sari",
+        "kecamatan": "Buahbatu",
+        "nilai_klaster_1": 85.39,
+        "nilai_klaster_2": 91.81,
+        "nilai_klaster_3": 79.08,
+        "total_nilai": 256.28
+    },
+    {
+        "no": 62,
+        "kelurahan": "Margasari",
+        "kecamatan": "Buahbatu",
+        "nilai_klaster_1": 87.7,
+        "nilai_klaster_2": 61.68,
+        "nilai_klaster_3": 67.92,
+        "total_nilai": 217.3
+    },
+    {
+        "no": 63,
+        "kelurahan": "Sekejati",
+        "kecamatan": "Buahbatu",
+        "nilai_klaster_1": 73.37,
+        "nilai_klaster_2": 76.36,
+        "nilai_klaster_3": 63.79,
+        "total_nilai": 213.52
+    },
+    {
+        "no": 64,
+        "kelurahan": "Cijaura",
+        "kecamatan": "Buahbatu",
+        "nilai_klaster_1": 94.12,
+        "nilai_klaster_2": 67.38,
+        "nilai_klaster_3": 73.35,
+        "total_nilai": 234.85
+    },
+    {
+        "no": 65,
+        "kelurahan": "Cihaurgeulis",
+        "kecamatan": "Cibeunying Kaler",
+        "nilai_klaster_1": 66.04,
+        "nilai_klaster_2": 84.89,
+        "nilai_klaster_3": 93.38,
+        "total_nilai": 244.31
+    },
+    {
+        "no": 66,
+        "kelurahan": "Sukaluyu",
+        "kecamatan": "Cibeunying Kaler",
+        "nilai_klaster_1": 71.78,
+        "nilai_klaster_2": 86.32,
+        "nilai_klaster_3": 87.07,
+        "total_nilai": 245.17
+    },
+    {
+        "no": 67,
+        "kelurahan": "Neglasari",
+        "kecamatan": "Cibeunying Kaler",
+        "nilai_klaster_1": 90.57,
+        "nilai_klaster_2": 82.63,
+        "nilai_klaster_3": 77.44,
+        "total_nilai": 250.64
+    },
+    {
+        "no": 68,
+        "kelurahan": "Cigadung",
+        "kecamatan": "Cibeunying Kaler",
+        "nilai_klaster_1": 70.68,
+        "nilai_klaster_2": 90.76,
+        "nilai_klaster_3": 70.57,
+        "total_nilai": 232.01
+    },
+    {
+        "no": 69,
+        "kelurahan": "Cicadas",
+        "kecamatan": "Cibeunying Kidul",
+        "nilai_klaster_1": 93.5,
+        "nilai_klaster_2": 68.07,
+        "nilai_klaster_3": 79.42,
+        "total_nilai": 240.99
+    },
+    {
+        "no": 70,
+        "kelurahan": "Sukamaju",
+        "kecamatan": "Cibeunying Kidul",
+        "nilai_klaster_1": 64.78,
+        "nilai_klaster_2": 74.78,
+        "nilai_klaster_3": 91.78,
+        "total_nilai": 231.34
+    },
+    {
+        "no": 71,
+        "kelurahan": "Sukapada",
+        "kecamatan": "Cibeunying Kidul",
+        "nilai_klaster_1": 78.49,
+        "nilai_klaster_2": 87.66,
+        "nilai_klaster_3": 70.15,
+        "total_nilai": 236.3
+    },
+    {
+        "no": 72,
+        "kelurahan": "Padasuka",
+        "kecamatan": "Cibeunying Kidul",
+        "nilai_klaster_1": 93.04,
+        "nilai_klaster_2": 94.76,
+        "nilai_klaster_3": 64.94,
+        "total_nilai": 252.74
+    },
+    {
+        "no": 73,
+        "kelurahan": "Sukapada",
+        "kecamatan": "Cibeunying Kidul",
+        "nilai_klaster_1": 88.99,
+        "nilai_klaster_2": 85.12,
+        "nilai_klaster_3": 81.89,
+        "total_nilai": 256.0
+    },
+    {
+        "no": 74,
+        "kelurahan": "Pasirlayung",
+        "kecamatan": "Cibeunying Kidul",
+        "nilai_klaster_1": 91.39,
+        "nilai_klaster_2": 83.19,
+        "nilai_klaster_3": 72.43,
+        "total_nilai": 247.01
+    },
+    {
+        "no": 75,
+        "kelurahan": "Cipadung",
+        "kecamatan": "Cibiru",
+        "nilai_klaster_1": 71.67,
+        "nilai_klaster_2": 75.6,
+        "nilai_klaster_3": 65.79,
+        "total_nilai": 213.06
+    },
+    {
+        "no": 76,
+        "kelurahan": "Cisurupan",
+        "kecamatan": "Cibiru",
+        "nilai_klaster_1": 62.2,
+        "nilai_klaster_2": 78.2,
+        "nilai_klaster_3": 92.43,
+        "total_nilai": 232.83
+    },
+    {
+        "no": 77,
+        "kelurahan": "Palasari",
+        "kecamatan": "Cibiru",
+        "nilai_klaster_1": 65.3,
+        "nilai_klaster_2": 69.76,
+        "nilai_klaster_3": 62.06,
+        "total_nilai": 197.12
+    },
+    {
+        "no": 78,
+        "kelurahan": "Pasir Biru",
+        "kecamatan": "Cibiru",
+        "nilai_klaster_1": 75.95,
+        "nilai_klaster_2": 91.57,
+        "nilai_klaster_3": 63.75,
+        "total_nilai": 231.27
+    },
+    {
+        "no": 79,
+        "kelurahan": "Pasirkaliki",
+        "kecamatan": "Cicendo",
+        "nilai_klaster_1": 80.02,
+        "nilai_klaster_2": 73.31,
+        "nilai_klaster_3": 83.6,
+        "total_nilai": 236.93
+    },
+    {
+        "no": 80,
+        "kelurahan": "Arjuna",
+        "kecamatan": "Cicendo",
+        "nilai_klaster_1": 84.87,
+        "nilai_klaster_2": 82.17,
+        "nilai_klaster_3": 64.18,
+        "total_nilai": 231.22
+    },
+    {
+        "no": 81,
+        "kelurahan": "Pajajaran",
+        "kecamatan": "Cicendo",
+        "nilai_klaster_1": 80.01,
+        "nilai_klaster_2": 83.77,
+        "nilai_klaster_3": 87.5,
+        "total_nilai": 251.28
+    },
+    {
+        "no": 82,
+        "kelurahan": "Pamoyanan",
+        "kecamatan": "Cicendo",
+        "nilai_klaster_1": 62.49,
+        "nilai_klaster_2": 69.89,
+        "nilai_klaster_3": 63.35,
+        "total_nilai": 195.73
+    },
+    {
+        "no": 83,
+        "kelurahan": "Husen Sastranegara",
+        "kecamatan": "Cicendo",
+        "nilai_klaster_1": 73.54,
+        "nilai_klaster_2": 80.03,
+        "nilai_klaster_3": 76.33,
+        "total_nilai": 229.9
+    },
+    {
+        "no": 84,
+        "kelurahan": "Sukaraja",
+        "kecamatan": "Cicendo",
+        "nilai_klaster_1": 65.06,
+        "nilai_klaster_2": 84.17,
+        "nilai_klaster_3": 69.04,
+        "total_nilai": 218.27
+    },
+    {
+        "no": 85,
+        "kelurahan": "Hegarmanah",
+        "kecamatan": "Cidadap",
+        "nilai_klaster_1": 78.11,
+        "nilai_klaster_2": 79.05,
+        "nilai_klaster_3": 80.0,
+        "total_nilai": 237.16
+    },
+    {
+        "no": 86,
+        "kelurahan": "Ciumbuleuit",
+        "kecamatan": "Cidadap",
+        "nilai_klaster_1": 60.2,
+        "nilai_klaster_2": 91.0,
+        "nilai_klaster_3": 82.6,
+        "total_nilai": 233.8
+    },
+    {
+        "no": 87,
+        "kelurahan": "Ledeng",
+        "kecamatan": "Cidadap",
+        "nilai_klaster_1": 94.89,
+        "nilai_klaster_2": 84.21,
+        "nilai_klaster_3": 75.25,
+        "total_nilai": 254.35
+    },
+    {
+        "no": 88,
+        "kelurahan": "Babakan Penghulu",
+        "kecamatan": "Cinambo",
+        "nilai_klaster_1": 76.95,
+        "nilai_klaster_2": 75.77,
+        "nilai_klaster_3": 79.7,
+        "total_nilai": 232.42
+    },
+    {
+        "no": 89,
+        "kelurahan": "Cisaranten Wetan",
+        "kecamatan": "Cinambo",
+        "nilai_klaster_1": 62.12,
+        "nilai_klaster_2": 63.53,
+        "nilai_klaster_3": 78.03,
+        "total_nilai": 203.68
+    },
+    {
+        "no": 90,
+        "kelurahan": "Pakemitan",
+        "kecamatan": "Cinambo",
+        "nilai_klaster_1": 79.18,
+        "nilai_klaster_2": 89.35,
+        "nilai_klaster_3": 68.66,
+        "total_nilai": 237.19
+    },
+    {
+        "no": 91,
+        "kelurahan": "Sukamulya",
+        "kecamatan": "Cinambo",
+        "nilai_klaster_1": 74.06,
+        "nilai_klaster_2": 69.97,
+        "nilai_klaster_3": 91.04,
+        "total_nilai": 235.07
+    },
+    {
+        "no": 92,
+        "kelurahan": "Cipaganti",
+        "kecamatan": "Coblong",
+        "nilai_klaster_1": 93.76,
+        "nilai_klaster_2": 71.3,
+        "nilai_klaster_3": 89.21,
+        "total_nilai": 254.27
+    },
+    {
+        "no": 93,
+        "kelurahan": "Lebak Gede",
+        "kecamatan": "Coblong",
+        "nilai_klaster_1": 78.03,
+        "nilai_klaster_2": 93.62,
+        "nilai_klaster_3": 82.77,
+        "total_nilai": 254.42
+    },
+    {
+        "no": 94,
+        "kelurahan": "Lebak Siliwangi",
+        "kecamatan": "Coblong",
+        "nilai_klaster_1": 87.05,
+        "nilai_klaster_2": 82.11,
+        "nilai_klaster_3": 62.23,
+        "total_nilai": 231.39
+    },
+    {
+        "no": 95,
+        "kelurahan": "Sadang Serang",
+        "kecamatan": "Coblong",
+        "nilai_klaster_1": 68.55,
+        "nilai_klaster_2": 88.72,
+        "nilai_klaster_3": 85.58,
+        "total_nilai": 242.85
+    },
+    {
+        "no": 96,
+        "kelurahan": "Sekeloa",
+        "kecamatan": "Coblong",
+        "nilai_klaster_1": 71.4,
+        "nilai_klaster_2": 77.16,
+        "nilai_klaster_3": 81.01,
+        "total_nilai": 229.57
+    },
+    {
+        "no": 97,
+        "kelurahan": "Dago",
+        "kecamatan": "Coblong",
+        "nilai_klaster_1": 92.2,
+        "nilai_klaster_2": 80.75,
+        "nilai_klaster_3": 72.97,
+        "total_nilai": 245.92
+    },
+    {
+        "no": 98,
+        "kelurahan": "Cimincrang",
+        "kecamatan": "Gedebage",
+        "nilai_klaster_1": 77.67,
+        "nilai_klaster_2": 93.83,
+        "nilai_klaster_3": 79.43,
+        "total_nilai": 250.93
+    },
+    {
+        "no": 99,
+        "kelurahan": "Cisaranten Kidul",
+        "kecamatan": "Gedebage",
+        "nilai_klaster_1": 74.2,
+        "nilai_klaster_2": 77.23,
+        "nilai_klaster_3": 67.47,
+        "total_nilai": 218.9
+    },
+    {
+        "no": 100,
+        "kelurahan": "Rancabolang",
+        "kecamatan": "Gedebage",
+        "nilai_klaster_1": 64.6,
+        "nilai_klaster_2": 74.86,
+        "nilai_klaster_3": 79.3,
+        "total_nilai": 218.76
+    },
+    {
+        "no": 101,
+        "kelurahan": "Rancanumpang",
+        "kecamatan": "Gedebage",
+        "nilai_klaster_1": 68.81,
+        "nilai_klaster_2": 60.84,
+        "nilai_klaster_3": 77.29,
+        "total_nilai": 206.94
+    },
+    {
+        "no": 102,
+        "kelurahan": "Babakan Surabaya",
+        "kecamatan": "Kiaracondong",
+        "nilai_klaster_1": 75.98,
+        "nilai_klaster_2": 91.62,
+        "nilai_klaster_3": 86.01,
+        "total_nilai": 253.61
+    },
+    {
+        "no": 103,
+        "kelurahan": "Kebon Jayanti",
+        "kecamatan": "Kiaracondong",
+        "nilai_klaster_1": 78.5,
+        "nilai_klaster_2": 80.04,
+        "nilai_klaster_3": 71.39,
+        "total_nilai": 229.93
+    },
+    {
+        "no": 104,
+        "kelurahan": "Cicaheum",
+        "kecamatan": "Kiaracondong",
+        "nilai_klaster_1": 64.12,
+        "nilai_klaster_2": 76.34,
+        "nilai_klaster_3": 61.97,
+        "total_nilai": 202.43
+    },
+    {
+        "no": 105,
+        "kelurahan": "Babakan Sari",
+        "kecamatan": "Kiaracondong",
+        "nilai_klaster_1": 61.4,
+        "nilai_klaster_2": 92.67,
+        "nilai_klaster_3": 61.17,
+        "total_nilai": 215.24
+    },
+    {
+        "no": 106,
+        "kelurahan": "Kebon Kangkung",
+        "kecamatan": "Kiaracondong",
+        "nilai_klaster_1": 60.62,
+        "nilai_klaster_2": 94.21,
+        "nilai_klaster_3": 62.6,
+        "total_nilai": 217.43
+    },
+    {
+        "no": 107,
+        "kelurahan": "Sukapura",
+        "kecamatan": "Kiaracondong",
+        "nilai_klaster_1": 87.06,
+        "nilai_klaster_2": 83.82,
+        "nilai_klaster_3": 91.57,
+        "total_nilai": 262.45
+    },
+    {
+        "no": 108,
+        "kelurahan": "Cikawao",
+        "kecamatan": "Lengkong",
+        "nilai_klaster_1": 77.88,
+        "nilai_klaster_2": 78.68,
+        "nilai_klaster_3": 67.61,
+        "total_nilai": 224.17
+    },
+    {
+        "no": 109,
+        "kelurahan": "Paledang",
+        "kecamatan": "Lengkong",
+        "nilai_klaster_1": 82.77,
+        "nilai_klaster_2": 60.47,
+        "nilai_klaster_3": 73.69,
+        "total_nilai": 216.93
+    },
+    {
+        "no": 110,
+        "kelurahan": "Burangrang",
+        "kecamatan": "Lengkong",
+        "nilai_klaster_1": 85.2,
+        "nilai_klaster_2": 75.18,
+        "nilai_klaster_3": 80.24,
+        "total_nilai": 240.62
+    },
+    {
+        "no": 111,
+        "kelurahan": "Malabar",
+        "kecamatan": "Lengkong",
+        "nilai_klaster_1": 80.29,
+        "nilai_klaster_2": 85.44,
+        "nilai_klaster_3": 94.19,
+        "total_nilai": 259.92
+    },
+    {
+        "no": 112,
+        "kelurahan": "Lingkar Selatan",
+        "kecamatan": "Lengkong",
+        "nilai_klaster_1": 75.95,
+        "nilai_klaster_2": 86.75,
+        "nilai_klaster_3": 68.55,
+        "total_nilai": 231.25
+    },
+    {
+        "no": 113,
+        "kelurahan": "Turangga",
+        "kecamatan": "Lengkong",
+        "nilai_klaster_1": 72.94,
+        "nilai_klaster_2": 67.71,
+        "nilai_klaster_3": 61.77,
+        "total_nilai": 202.42
+    },
+    {
+        "no": 114,
+        "kelurahan": "Cijagra",
+        "kecamatan": "Lengkong",
+        "nilai_klaster_1": 87.01,
+        "nilai_klaster_2": 85.97,
+        "nilai_klaster_3": 61.1,
+        "total_nilai": 234.08
+    },
+    {
+        "no": 115,
+        "kelurahan": "Jatihandap",
+        "kecamatan": "Mandalajati",
+        "nilai_klaster_1": 69.06,
+        "nilai_klaster_2": 61.88,
+        "nilai_klaster_3": 80.46,
+        "total_nilai": 211.4
+    },
+    {
+        "no": 116,
+        "kelurahan": "Karang Pamulang",
+        "kecamatan": "Mandalajati",
+        "nilai_klaster_1": 65.52,
+        "nilai_klaster_2": 70.51,
+        "nilai_klaster_3": 61.98,
+        "total_nilai": 198.01
+    },
+    {
+        "no": 117,
+        "kelurahan": "Pasir Impun",
+        "kecamatan": "Mandalajati",
+        "nilai_klaster_1": 95.0,
+        "nilai_klaster_2": 83.69,
+        "nilai_klaster_3": 73.2,
+        "total_nilai": 251.89
+    },
+    {
+        "no": 118,
+        "kelurahan": "Sindang Jaya",
+        "kecamatan": "Mandalajati",
+        "nilai_klaster_1": 61.85,
+        "nilai_klaster_2": 87.53,
+        "nilai_klaster_3": 90.85,
+        "total_nilai": 240.23
+    },
+    {
+        "no": 119,
+        "kelurahan": "Cipadung Kidul",
+        "kecamatan": "Panyileukan",
+        "nilai_klaster_1": 88.24,
+        "nilai_klaster_2": 86.73,
+        "nilai_klaster_3": 83.01,
+        "total_nilai": 257.98
+    },
+    {
+        "no": 120,
+        "kelurahan": "Cipadung Kulon",
+        "kecamatan": "Panyileukan",
+        "nilai_klaster_1": 80.12,
+        "nilai_klaster_2": 65.4,
+        "nilai_klaster_3": 93.01,
+        "total_nilai": 238.53
+    },
+    {
+        "no": 121,
+        "kelurahan": "Cipadung Wetan",
+        "kecamatan": "Panyileukan",
+        "nilai_klaster_1": 80.88,
+        "nilai_klaster_2": 93.65,
+        "nilai_klaster_3": 70.25,
+        "total_nilai": 244.78
+    },
+    {
+        "no": 122,
+        "kelurahan": "Mekar Mulya",
+        "kecamatan": "Panyileukan",
+        "nilai_klaster_1": 66.11,
+        "nilai_klaster_2": 90.11,
+        "nilai_klaster_3": 82.22,
+        "total_nilai": 238.44
+    },
+    {
+        "no": 123,
+        "kelurahan": "Cipamokolan",
+        "kecamatan": "Rancasari",
+        "nilai_klaster_1": 78.7,
+        "nilai_klaster_2": 74.2,
+        "nilai_klaster_3": 88.6,
+        "total_nilai": 241.5
+    },
+    {
+        "no": 124,
+        "kelurahan": "Derwati",
+        "kecamatan": "Rancasari",
+        "nilai_klaster_1": 71.8,
+        "nilai_klaster_2": 66.89,
+        "nilai_klaster_3": 81.65,
+        "total_nilai": 220.34
+    },
+    {
+        "no": 125,
+        "kelurahan": "Mekarjaya",
+        "kecamatan": "Rancasari",
+        "nilai_klaster_1": 83.02,
+        "nilai_klaster_2": 87.18,
+        "nilai_klaster_3": 85.79,
+        "total_nilai": 255.99
+    },
+    {
+        "no": 126,
+        "kelurahan": "Manjahlega",
+        "kecamatan": "Rancasari",
+        "nilai_klaster_1": 89.92,
+        "nilai_klaster_2": 81.82,
+        "nilai_klaster_3": 90.89,
+        "total_nilai": 262.63
+    },
+    {
+        "no": 127,
+        "kelurahan": "Balong Gede",
+        "kecamatan": "Regol",
+        "nilai_klaster_1": 88.4,
+        "nilai_klaster_2": 70.39,
+        "nilai_klaster_3": 65.22,
+        "total_nilai": 224.01
+    },
+    {
+        "no": 128,
+        "kelurahan": "Ciateul",
+        "kecamatan": "Regol",
+        "nilai_klaster_1": 71.61,
+        "nilai_klaster_2": 81.52,
+        "nilai_klaster_3": 89.75,
+        "total_nilai": 242.88
+    },
+    {
+        "no": 129,
+        "kelurahan": "Pungkur",
+        "kecamatan": "Regol",
+        "nilai_klaster_1": 86.21,
+        "nilai_klaster_2": 86.69,
+        "nilai_klaster_3": 68.12,
+        "total_nilai": 241.02
+    },
+    {
+        "no": 130,
+        "kelurahan": "Cigereleng",
+        "kecamatan": "Regol",
+        "nilai_klaster_1": 70.89,
+        "nilai_klaster_2": 60.36,
+        "nilai_klaster_3": 61.69,
+        "total_nilai": 192.94
+    },
+    {
+        "no": 131,
+        "kelurahan": "Antapani Kidul",
+        "kecamatan": "Antapani",
+        "nilai_klaster_1": 77.49,
+        "nilai_klaster_2": 62.58,
+        "nilai_klaster_3": 87.11,
+        "total_nilai": 227.18
+    },
+    {
+        "no": 132,
+        "kelurahan": "Pasirluyu",
+        "kecamatan": "Regol",
+        "nilai_klaster_1": 70.05,
+        "nilai_klaster_2": 66.72,
+        "nilai_klaster_3": 66.59,
+        "total_nilai": 203.36
+    },
+    {
+        "no": 133,
+        "kelurahan": "Ciseureuh",
+        "kecamatan": "Regol",
+        "nilai_klaster_1": 66.56,
+        "nilai_klaster_2": 68.3,
+        "nilai_klaster_3": 94.41,
+        "total_nilai": 229.27
+    },
+    {
+        "no": 134,
+        "kelurahan": "Pasteur",
+        "kecamatan": "Sukajadi",
+        "nilai_klaster_1": 76.01,
+        "nilai_klaster_2": 75.64,
+        "nilai_klaster_3": 70.75,
+        "total_nilai": 222.4
+    },
+    {
+        "no": 135,
+        "kelurahan": "Sarijadi",
+        "kecamatan": "Sukasari",
+        "nilai_klaster_1": 73.44,
+        "nilai_klaster_2": 67.07,
+        "nilai_klaster_3": 71.96,
+        "total_nilai": 212.47
+    },
+    {
+        "no": 136,
+        "kelurahan": "Sukabungah",
+        "kecamatan": "Sukajadi",
+        "nilai_klaster_1": 78.4,
+        "nilai_klaster_2": 80.31,
+        "nilai_klaster_3": 70.31,
+        "total_nilai": 229.02
+    },
+    {
+        "no": 137,
+        "kelurahan": "Sukagalih",
+        "kecamatan": "Sukajadi",
+        "nilai_klaster_1": 81.05,
+        "nilai_klaster_2": 65.97,
+        "nilai_klaster_3": 72.28,
+        "total_nilai": 219.3
+    },
+    {
+        "no": 138,
+        "kelurahan": "Sukawarna",
+        "kecamatan": "Sukajadi",
+        "nilai_klaster_1": 68.09,
+        "nilai_klaster_2": 70.7,
+        "nilai_klaster_3": 69.33,
+        "total_nilai": 208.12
+    },
+    {
+        "no": 139,
+        "kelurahan": "Sarijadi",
+        "kecamatan": "Sukasari",
+        "nilai_klaster_1": 66.31,
+        "nilai_klaster_2": 91.52,
+        "nilai_klaster_3": 85.48,
+        "total_nilai": 243.31
+    },
+    {
+        "no": 140,
+        "kelurahan": "Sukarasa",
+        "kecamatan": "Sukasari",
+        "nilai_klaster_1": 68.98,
+        "nilai_klaster_2": 85.73,
+        "nilai_klaster_3": 86.62,
+        "total_nilai": 241.33
+    },
+    {
+        "no": 141,
+        "kelurahan": "Gegerkalong",
+        "kecamatan": "Sukasari",
+        "nilai_klaster_1": 91.12,
+        "nilai_klaster_2": 65.36,
+        "nilai_klaster_3": 62.33,
+        "total_nilai": 218.81
+    },
+    {
+        "no": 142,
+        "kelurahan": "Isola",
+        "kecamatan": "Sukasari",
+        "nilai_klaster_1": 72.87,
+        "nilai_klaster_2": 75.73,
+        "nilai_klaster_3": 70.75,
+        "total_nilai": 219.35
+    },
+    {
+        "no": 143,
+        "kelurahan": "Braga",
+        "kecamatan": "Sumur Bandung",
+        "nilai_klaster_1": 69.43,
+        "nilai_klaster_2": 90.27,
+        "nilai_klaster_3": 81.19,
+        "total_nilai": 240.89
+    },
+    {
+        "no": 144,
+        "kelurahan": "Kebon Pisang",
+        "kecamatan": "Sumur Bandung",
+        "nilai_klaster_1": 91.12,
+        "nilai_klaster_2": 73.06,
+        "nilai_klaster_3": 72.59,
+        "total_nilai": 236.77
+    },
+    {
+        "no": 145,
+        "kelurahan": "Merdeka",
+        "kecamatan": "Sumur Bandung",
+        "nilai_klaster_1": 91.64,
+        "nilai_klaster_2": 92.48,
+        "nilai_klaster_3": 89.16,
+        "total_nilai": 273.28
+    },
+    {
+        "no": 146,
+        "kelurahan": "Babakan Ciamis",
+        "kecamatan": "Sumur Bandung",
+        "nilai_klaster_1": 74.8,
+        "nilai_klaster_2": 86.32,
+        "nilai_klaster_3": 75.57,
+        "total_nilai": 236.69
+    },
+    {
+        "no": 147,
+        "kelurahan": "Cigending",
+        "kecamatan": "Ujung Berung",
+        "nilai_klaster_1": 71.71,
+        "nilai_klaster_2": 76.78,
+        "nilai_klaster_3": 91.66,
+        "total_nilai": 240.15
+    },
+    {
+        "no": 148,
+        "kelurahan": "Pasirjati",
+        "kecamatan": "Ujung Berung",
+        "nilai_klaster_1": 85.45,
+        "nilai_klaster_2": 68.72,
+        "nilai_klaster_3": 66.43,
+        "total_nilai": 220.6
+    },
+    {
+        "no": 149,
+        "kelurahan": "Pasanggrahan",
+        "kecamatan": "Ujung Berung",
+        "nilai_klaster_1": 72.43,
+        "nilai_klaster_2": 86.6,
+        "nilai_klaster_3": 74.55,
+        "total_nilai": 233.58
+    },
+    {
+        "no": 150,
+        "kelurahan": "Pasir Wangi",
+        "kecamatan": "Ujung Berung",
+        "nilai_klaster_1": 88.88,
+        "nilai_klaster_2": 69.53,
+        "nilai_klaster_3": 61.41,
+        "total_nilai": 219.82
+    },
+    {
+        "no": 151,
+        "kelurahan": "Pasir Endah",
+        "kecamatan": "Ujung Berung",
+        "nilai_klaster_1": 93.92,
+        "nilai_klaster_2": 74.98,
+        "nilai_klaster_3": 93.41,
+        "total_nilai": 262.31
+    }
+]

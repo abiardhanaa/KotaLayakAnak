@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "983291098069",
+    "project_id": "kotalayanananak",
+    "storage_bucket": "kotalayanananak.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:983291098069:android:8a522c9534acd9af98835c",
+        "android_client_info": {
+          "package_name": "com.example.kotalayakanak"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeBbKhBhVpcNmkjcZWjRHxrquWS8bf2BU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
